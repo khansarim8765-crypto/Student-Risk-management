@@ -1,0 +1,11 @@
+Student_ID,Student_Name,Attendance_Rate_Percent,Current_GPA,Assignments_Completed_Percent,Risk_Level
+STU_1000,Ali,95,3.8,100,Low
+STU_1001,Ayesha,60,1.5,50,High
+STU_1002,Bilal,85,2.9,80,Low
+STU_1003,Fatima,45,1.1,30,High
+STU_1004,Hamza,90,3.4,95,Low
+STU_1005,Zainab,70,2.1,60,Medium
+STU_1006,Usman,92,3.6,90,Low
+STU_1007,Sana,55,1.8,40,High
+STU_1008,Omer,88,3.0,85,Low
+STU_1009,Mariam,78,2.5,70,Medium
